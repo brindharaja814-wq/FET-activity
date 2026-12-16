@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TechStore - Smart Watch</title>
+
+    <style>
+        /* General Styling */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+            color: #222;
+            transition: 0.3s;
+        }
+
+        body.dark {
+            background-color: #222;
+            color: white;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background-color: #eeeeee;
+        }
+
+        body.dark nav,
+        body.dark footer {
+            background-color: #333;
+        }
+
+        nav h2 {
+            color: #567c8d;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: inherit;
+            margin: 12px;
+        }
+
+        button {
+            background-color: #567c8d;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Hero Section - Flexbox */
+        .hero {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 70px 30px;
+            gap: 30px;
+            background-color: #f2f5f6;
+        }
+
+        body.dark .hero {
+            background-color: #2d3539;
+        }
+
+        .hero-text {
+            max-width: 450px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+        }
+
+        .hero img {
+            width: 350px;
+            max-width: 100%;
+            border-radius: 12px;
+        }
+
+        /* Common Sections */
+        section {
+            padding: 50px 30px;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #567c8d;
+        }
+
+        /* About */
+        .about {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+        /* Features - CSS Grid */
+        .feature-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background-color: #eeeeee;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        body.dark .card {
+            background-color: #383838;
+        }
+
+        .card h3 {
+            color: #567c8d;
+        }
+
+        /* Specifications */
+        .specifications {
+            background-color: #f2f5f6;
+        }
+
+        body.dark .specifications {
+            background-color: #2d3539;
+        }
+
+        table {
+            margin: auto;
+            border-collapse: collapse;
+            width: 70%;
+        }
+
+        td {
+            padding: 15px;
+            border: 1px solid #aaa;
+        }
+
+        /* Reviews */
+        .reviews {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #eeeeee;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 700px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .feature-container,
+            .reviews {
+                grid-template-columns: 1fr;
+            }
+
+            table {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>TechStore</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+        </div>
+
+        <button onclick="toggleMode()">Dark / Light</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+            <h1>Meet Your New Smart Watch</h1>
+
+            <p>
+                Stay connected, track your fitness and
+                manage your daily activities with our
+                latest smart watch.
+            </p>
+
+            <h2>₹2,999</h2>
+
+            <button>Buy Now</button>
+        </div>
+
+        <img src="https://m.media-amazon.com/images/I/4156Z5en-VL._AC_UY1000_.jpg"
+             alt="Smart Watch">
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+
+        <h2>About Our Product</h2>
+
+        <div class="about">
+            <p>
+                Our Smart Watch is designed to make your
+                everyday life easier. It helps you stay
+                connected, monitor your activities and
+                manage your daily schedule.
+            </p>
+
+            <p>
+                With a modern design and useful features,
+                it is suitable for everyday use.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Features Section -->
+    <section id="features">
+
+        <h2>Product Features</h2>
+
+        <div class="feature-container">
+
+            <div class="card">
+                <h3>Fitness Tracking</h3>
+                <p>Track your daily steps and activities.</p>
+            </div>
+
+            <div class="card">
+                <h3>Long Battery</h3>
+                <p>Enjoy long-lasting battery performance.</p>
+            </div>
+
+            <div class="card">
+                <h3>Smart Notifications</h3>
+                <p>Receive calls and messages instantly.</p>
+            </div>
+
+            <div class="card">
+                <h3>Modern Design</h3>
+                <p>A stylish design for everyday use.</p>
+            </div>
+
+            <div class="card">
+                <h3>Water Resistant</h3>
+                <p>Designed to handle everyday splashes.</p>
+            </div>
+
+            <div class="card">
+                <h3>Easy to Use</h3>
+                <p>Simple controls and a user-friendly display.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Specifications Section -->
+    <section class="specifications">
+
+        <h2>Product Specifications</h2>
+
+        <table>
+            <tr>
+                <td>Product</td>
+                <td>Smart Watch</td>
+            </tr>
+
+            <tr>
+                <td>Display</td>
+                <td>Touch Screen</td>
+            </tr>
+
+            <tr>
+                <td>Battery</td>
+                <td>Long Lasting</td>
+            </tr>
+
+            <tr>
+                <td>Connectivity</td>
+                <td>Bluetooth</td>
+            </tr>
+
+            <tr>
+                <td>Price</td>
+                <td>₹2,999</td>
+            </tr>
+        </table>
+
+    </section>
+
+    <!-- Reviews Section -->
+    <section>
+
+        <h2>Customer Reviews</h2>
+
+        <div class="reviews">
+
+            <div class="card">
+                <h3>Rahul</h3>
+                <p>⭐⭐⭐⭐⭐</p>
+                <p>Good design and useful features.</p>
+            </div>
+
+            <div class="card">
+                <h3>Priya</h3>
+                <p>⭐⭐⭐⭐</p>
+                <p>Easy to use and looks stylish.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 TechStore. All Rights Reserved.</p>
+        <p>Designed using HTML, CSS and JavaScript.</p>
+    </footer>
+
+    <!-- JavaScript for Dark / Light Mode -->
+    <script>
+        function toggleMode() {
+            document.body.classList.toggle("dark");
+        }
+    </script>
+
+</body>
+</html>
+
+
+
+
